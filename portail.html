@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TP10</title>
+    <link rel="stylesheet" type="text/css" href="portail.css" />
+  </head>
+  <body>
+    <h1 class="portal">JS Arena</h1>
+    <form id="form">
+      <label for="name" class="pseudo">Pseudo&nbsp;: </label
+      ><input type="text" placeholder="Ex : Tchoupi" id="name" value="Maxime" />
+      <label for="back" class="back">lien backend&nbsp;: </label
+      ><input
+        type="text"
+        placeholder="ws://10.45.31.53:8000/ws"
+        value="ws://13.38.137.68:8000/ws"
+        id="back"
+      />
+      <label class="choice-perso">Choisis ton skin&nbsp;:</label>
+      <div class="skin"></div>
+      <button type="submit">join game</button>
+    </form>
+    <form id="dash">
+      <button type="submit" class="dashboard">View dashboard</button>
+    </form>
+    <script src="portail.js"></script>
+  </body>
+</html>
+<!--13.38.137.68:8000-->
